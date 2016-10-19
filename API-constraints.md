@@ -20,6 +20,16 @@ See also the reverse mapping in [Code name to purpose API Accepts header mapping
 
 The API can return different content types based on the `Accepts` header. This includes raw data, JSON, HTML, full, diff, patch, and others.
 
+### JSON
+
+These sorts of JSON structures are in the responses:
+
+* Array of arrays
+* Array of hashrefs (probably paged)
+* Array of strings
+* Hashref (getting a single thing)
+* Empty response (especially 204 and 404 responses)
+
 ## Rate limiting
 
 Hitting `/rate_limit` has [rate limit headers and JSON](https://developer.github.com/v3/rate_limit/). These are by IP address, not user.
