@@ -22,9 +22,11 @@ The API can return different content types based on the `Accepts` header. This i
 
 ## Rate limiting
 
+Hitting `/rate_limit` has [rate limit headers and JSON](https://developer.github.com/v3/rate_limit/). These are by IP address, not user.
+
 ## Pagination
 
-This is mostly through the Link header.
+This is mostly through the Link header. You have to preform several requests to get the full list, but you can also start and end wherever you like.
 
 ## Public and owner API
 
@@ -67,4 +69,3 @@ Some of the values are virtually infinite sets (existing user). For an error, I'
 * Bad JSON (invalid?)
 * Wrong JSON (missing params)
 * Invalid fields
-
