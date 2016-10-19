@@ -15,7 +15,7 @@ Ghojo wants to represent the [GitHub API](https://developer.github.com/v3/) usin
 1. Make it easy for programmers to create targeted tools without a lot of boilerplate.
 1. Contain as much of the necessary code in the distro as reasonable.
 1. Consider a Ghojo local Mojo server. Don't get in the way of that.
-1. Make it easy to contribute for the competent programmer, but don't optimize for the contributor.
+1. Make it easy to contribute for the competent programmer, but don't optimize for the contributor if that violates other design goals.
 1. Reduce the number of abstractions and frameworks. Stay very close to the bare metal of the API.
 
 ## Perl specific rules
