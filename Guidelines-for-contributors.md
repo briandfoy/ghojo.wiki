@@ -37,6 +37,7 @@ Realize that in the early design phases, most code might be thrown away. The des
 * Work in branches to make merges easier.
 * Ask about big changes before you start a bunch of work. [Open an issue](https://github.com/briandfoy/ghojo/issues).
 * Write tests to demonstrate the deficiency, then fix it. This is kinda like TDD but not really.
+* I have [a style guide](https://github.com/briandfoy/ghojo/wiki/Coding-style-guide).
 
 ## Specifically disallowed
 
