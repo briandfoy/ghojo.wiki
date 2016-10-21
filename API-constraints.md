@@ -42,6 +42,12 @@ This is mostly through the Link header. You have to preform several requests to 
 
 Some things work for the authenticated user and others work for everyone. This means that you don't have to log in to use some parts of the API. The Ghojo API should handle this without a lot of programmer hassle (repeated code, etc).
 
+This includes the AAA:
+
+* Authentication: you log in with credentials that establish your identity.
+* Access: some things are rate limited or controlled by scopes 
+* Authorization: you need permissions for some things (teams and orgs)
+
 ## Grants API
 
 There are teams and organizations, and some members have different levels of permissions. When accessing these, Ghojo should check the grants for the user. This is especially important for good diagnostics.
