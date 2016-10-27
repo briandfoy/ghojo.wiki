@@ -85,3 +85,4 @@ Some of the values are virtually infinite sets (existing user). For an error, I'
 * Bad JSON (invalid?)
 * Wrong JSON (missing params)
 * Invalid fields
+* Needs a particular accept header (status 415)
