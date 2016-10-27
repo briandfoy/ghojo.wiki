@@ -4,7 +4,7 @@ The API has the following features that the Ghojo API needs to naturally represe
 
 ## Preview and extra features
 
-Some parts of the API include enhancements enabled by the declaration of MIME types in the `Accept` header.
+Some parts of the API include enhancements enabled by the declaration of MIME types in the `Accept` header. This should be the only MIME type in the header.
 
 * [Starring](https://developer.github.com/v3/activity/starring/): application/vnd.github.v3.star+json 
 * [Git Data](https://developer.github.com/v3/git/): application/vnd.github.cryptographer-preview
